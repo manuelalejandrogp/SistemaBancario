@@ -34,7 +34,7 @@ public class CuentaBancaria {
 
 
     protected void setSaldo(double nuevoSaldo) {
-        this.saldo = saldo + nuevoSaldo;
+        this.saldo = nuevoSaldo;
     }
 
     public String describir(){
